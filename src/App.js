@@ -107,7 +107,7 @@ function App() {
       formData.append('csvFile', file);
 
       // Upload file and process addresses
-      const response = await fetch('https://radarbackend.vercel.app/create-geofence', {
+      const response = await fetch('http://localhost:5000/create-geofence', {
         method: 'POST',
         body: formData // Send FormData directly, don't set Content-Type header
       });
